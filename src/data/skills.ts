@@ -24,11 +24,11 @@ export const skills = [
     cover: "/assets/design/find-repos.jpg",
   },
   {
-    href: "https://github.com/dulk-dev/chaochun-subtitle",
+    href: "https://github.com/dulk-dev/100x-ambition",
     kicker: "GitHub",
-    title: "chaochun-subtitle",
-    description: "基于 oil-subtitle 的字幕 skill。",
+    title: "100倍野心",
+    description: "先确认不能碰的限制，再放大100倍并对抗检验。",
     cta: "查看 skill",
-    cover: "/assets/design/subtitle.jpg",
+    cover: "/assets/design/ambition.jpg",
   },
 ] as const;
