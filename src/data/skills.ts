@@ -26,7 +26,7 @@ export const skills = [
   {
     href: "https://github.com/dulk-dev/100x-ambition",
     kicker: "GitHub",
-    title: "100倍野心",
+    title: "100x-ambition",
     description: "先确认不能碰的限制，再放大100倍并对抗检验。",
     cta: "查看 skill",
     cover: "/assets/design/ambition.jpg",
