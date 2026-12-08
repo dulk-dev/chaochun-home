@@ -16,12 +16,12 @@ export const articles = [
     cover: "/assets/design/vibe.jpg",
   },
   {
-    href: "https://flowus.cn/chaochun/share/ea68371a-760b-4944-952f-76cf96af9785?code=HS2DG2",
+    href: "https://flowus.cn/chaochun/share/abb88bd9-d0c1-416a-937d-34ffdfcb8336?code=HS2DG2",
     kicker: "Flowus",
-    title: "操作指南和教程",
+    title: "Chaochun原创",
     description: "",
     cta: "去 Flowus 阅读",
-    cover: "/assets/design/guide.jpg",
+    cover: "/assets/design/original.jpg",
   },
   {
     href: "https://flowus.cn/chaochun/share/c5eb71d0-87b5-4608-91f3-535648002cd3?code=HS2DG2",
